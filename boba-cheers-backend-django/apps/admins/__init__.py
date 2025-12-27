@@ -1,0 +1,7 @@
+default_app_config = 'apps.admins.apps.AdminsConfig'
+
+
+
+
+
+

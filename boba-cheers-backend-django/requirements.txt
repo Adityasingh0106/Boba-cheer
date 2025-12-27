@@ -1,0 +1,44 @@
+# Django Core
+Django==5.0.1
+djangorestframework==3.14.0
+django-cors-headers==4.3.1
+
+# Database
+psycopg2-binary==2.9.9
+
+# Authentication
+djangorestframework-simplejwt==5.3.1
+django-allauth==0.57.0
+
+# Real-time (WebSocket replacement for Socket.io)
+channels==4.0.0
+channels-redis==4.2.0
+daphne==4.0.0
+
+# Background Jobs
+celery==5.3.4
+redis==5.0.1
+
+# Utilities
+python-dotenv==1.0.0
+Pillow==10.2.0
+pytz==2024.1
+
+# Validation
+drf-spectacular==0.27.0  # API documentation
+
+# Payment Gateway
+razorpay==1.4.1
+
+# SMS/WhatsApp
+twilio==9.0.0
+
+# Development
+django-extensions==3.2.3
+ipython==8.20.0
+
+
+
+
+
+

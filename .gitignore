@@ -1,0 +1,21 @@
+# =========================
+# Frontend
+# =========================
+boba-cheers-frontend/node_modules/
+boba-cheers-frontend/.next/
+boba-cheers-frontend/.env.local
+
+# =========================
+# Backend
+# =========================
+boba-cheers-backend-django/venv/
+venv/
+__pycache__/
+*.pyc
+
+# =========================
+# Environment & System
+# =========================
+.env
+.DS_Store
+Thumbs.db

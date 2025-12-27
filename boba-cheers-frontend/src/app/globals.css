@@ -1,0 +1,175 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* VIBRANT ENERGETIC THEME 🎉 */
+    --background: 0 0% 100%;
+    --foreground: 0 0% 7%; /* #121212 */
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 7%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 7%;
+    --primary: 328 100% 62%; /* Electric Pink #FF3CAC */
+    --primary-foreground: 0 0% 100%;
+    --secondary: 33 100% 62%; /* Sunset Orange #FF9A3C */
+    --secondary-foreground: 0 0% 7%;
+    --muted: 0 0% 96%;
+    --muted-foreground: 0 0% 45%;
+    --accent: 180 88% 54%; /* Teal Blue #30E5E5 */
+    --accent-foreground: 0 0% 7%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 0 0% 90%;
+    --input: 0 0% 95%;
+    --ring: 328 100% 62%;
+    --radius: 1rem;
+  }
+
+  .dark {
+    --background: 0 0% 7%; /* #121212 */
+    --foreground: 0 0% 100%;
+    --card: 0 0% 12%; /* #1E1E1E */
+    --card-foreground: 0 0% 100%;
+    --popover: 0 0% 12%;
+    --popover-foreground: 0 0% 100%;
+    --primary: 328 100% 62%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 33 100% 62%;
+    --secondary-foreground: 0 0% 7%;
+    --muted: 0 0% 15%;
+    --muted-foreground: 0 0% 60%;
+    --accent: 180 88% 54%;
+    --accent-foreground: 0 0% 7%;
+    --destructive: 0 70% 50%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 0 0% 20%;
+    --input: 0 0% 18%;
+    --ring: 328 100% 62%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  
+  body {
+    @apply bg-background text-foreground antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-bold tracking-tight;
+  }
+
+  h1 {
+    @apply text-4xl md:text-5xl lg:text-6xl;
+  }
+
+  h2 {
+    @apply text-3xl md:text-4xl;
+  }
+
+  h3 {
+    @apply text-2xl md:text-3xl;
+  }
+}
+
+@layer components {
+  /* Glassmorphism with vibrant glow */
+  .glass {
+    @apply bg-white/90 backdrop-blur-xl border border-white/30;
+  }
+
+  .glass-dark {
+    @apply bg-black/40 backdrop-blur-xl border border-white/10;
+  }
+
+  /* Vibrant gradient backgrounds */
+  .bg-vibrant-pink-orange {
+    background: linear-gradient(135deg, #FF3CAC 0%, #FF9A3C 100%);
+  }
+
+  .bg-vibrant-teal-purple {
+    background: linear-gradient(135deg, #30E5E5 0%, #7D2EFF 100%);
+  }
+
+  .bg-vibrant-orange-yellow {
+    background: linear-gradient(135deg, #FF9A3C 0%, #FFE527 100%);
+  }
+
+  .bg-vibrant-full {
+    background: linear-gradient(135deg, #FF3CAC 0%, #7D2EFF 50%, #30E5E5 100%);
+  }
+
+  /* Energetic button styles */
+  .btn-vibrant-primary {
+    @apply bg-brand-pink hover:bg-brand-pink/90 text-white font-bold px-6 py-3 rounded-2xl transition-all duration-200 shadow-neon-pink hover:shadow-neon-pink hover:scale-105 active:scale-95;
+  }
+
+  .btn-vibrant-secondary {
+    @apply bg-brand-orange hover:bg-brand-orange/90 text-white font-bold px-6 py-3 rounded-2xl transition-all duration-200 shadow-neon-orange hover:shadow-neon-orange hover:scale-105 active:scale-95;
+  }
+
+  .btn-vibrant-teal {
+    @apply bg-brand-teal hover:bg-brand-teal/90 text-brand-dark-slate font-bold px-6 py-3 rounded-2xl transition-all duration-200 shadow-neon-teal hover:shadow-neon-teal hover:scale-105 active:scale-95;
+  }
+
+  /* Vibrant card styles */
+  .card-vibrant {
+    @apply bg-white rounded-3xl shadow-medium hover:shadow-vibrant transition-all duration-300 border border-gray-100 hover:scale-[1.02];
+  }
+
+  .card-vibrant-dark {
+    @apply bg-brand-soft-graphite rounded-3xl shadow-medium hover:shadow-vibrant transition-all duration-300 border border-white/10 hover:scale-[1.02];
+  }
+
+  /* Neon glow effects */
+  .glow-pink {
+    box-shadow: 0 0 20px rgba(255, 60, 172, 0.6), 0 0 40px rgba(255, 60, 172, 0.4);
+  }
+
+  .glow-teal {
+    box-shadow: 0 0 20px rgba(48, 229, 229, 0.6), 0 0 40px rgba(48, 229, 229, 0.4);
+  }
+
+  .glow-orange {
+    box-shadow: 0 0 20px rgba(255, 154, 60, 0.6), 0 0 40px rgba(255, 154, 60, 0.4);
+  }
+
+  /* Text gradients */
+  .text-gradient-pink-orange {
+    @apply bg-gradient-pink-orange bg-clip-text text-transparent;
+  }
+
+  .text-gradient-teal-purple {
+    @apply bg-gradient-teal-purple bg-clip-text text-transparent;
+  }
+
+  /* Smooth scroll */
+  html {
+    scroll-behavior: smooth;
+  }
+
+  /* Floating bubbles animation */
+  @keyframes bubble-float {
+    0%, 100% {
+      transform: translateY(0) translateX(0);
+    }
+    25% {
+      transform: translateY(-20px) translateX(10px);
+    }
+    50% {
+      transform: translateY(-40px) translateX(-10px);
+    }
+    75% {
+      transform: translateY(-20px) translateX(5px);
+    }
+  }
+
+  .bubble-float {
+    animation: bubble-float 4s ease-in-out infinite;
+  }
+}
+
